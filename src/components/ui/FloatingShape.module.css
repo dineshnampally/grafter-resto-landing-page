@@ -1,0 +1,38 @@
+.shape {
+  position: absolute;
+  animation: float 4s ease-in-out infinite;
+  z-index: -1;
+}
+
+
+.coralRectangle {
+  animation-delay: 1s;
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0) rotate(var(--rotation, 0deg));
+  }
+
+  50% {
+    transform: translateY(-15px) rotate(var(--rotation, 0deg));
+  }
+
+  100% {
+    transform: translateY(0) rotate(var(--rotation, 0deg));
+  }
+}
+
+.coralRectangle {
+  --rotation: 0deg;
+}
+
+.tealCircle {
+  --rotation: 0deg;
+}
+
+@media (max-width: 768px) {
+  .shape {
+    display: none;
+  }
+}

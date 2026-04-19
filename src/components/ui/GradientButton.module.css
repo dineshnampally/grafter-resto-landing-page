@@ -1,0 +1,30 @@
+.button {
+  background: var(--gradient-main);
+  color: #FFFFFF;
+  border: none;
+  width: 318px;
+  height: 60px;
+  border-radius: 60px;
+  font-family: 'Raleway', sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  letter-spacing: -0.5px;
+  cursor: pointer;
+  transition: opacity var(--transition-speed);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  margin: 0 auto;
+}
+
+.button:hover {
+  opacity: 0.9;
+}
+
+@media (max-width: 480px) {
+  .button {
+    width: 100%;
+    max-width: 318px;
+  }
+}

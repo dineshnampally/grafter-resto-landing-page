@@ -1,0 +1,75 @@
+.carouselWrapper {
+  overflow: hidden;
+  position: relative;
+  padding-bottom: 80px; 
+}
+
+.indicatorContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.indicatorTrack {
+  width: 319px;
+  height: 4px;
+  background-color: #E2E8F0;
+  border-radius: 8px;
+  position: relative;
+}
+
+.indicatorThumb {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  background-color: #1A1A1A;
+  border-radius: 8px;
+  transition: left var(--transition-speed) ease-out, width var(--transition-speed) ease-out;
+}
+
+.carouselTrack {
+  display: flex;
+  transition: transform var(--transition-speed) ease-out;
+  margin: 0 -12px;
+}
+
+.carouselItem {
+  flex: 0 0 33.3333%;
+  padding: 0 12px;
+}
+
+.controls {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 16px;
+}
+
+.arrowBtn {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid var(--color-divider);
+  background-color: var(--color-background);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all var(--transition-speed);
+  font-size: 1.2rem;
+  color: var(--color-primary-text);
+}
+
+.arrowBtn:hover:not(:disabled) {
+  background-color: var(--color-card-bg);
+  border-color: #cbd5e1;
+}
+
+.arrowBtn:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+  background-color: #f8fafc;
+}

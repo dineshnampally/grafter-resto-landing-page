@@ -1,0 +1,50 @@
+.card {
+  background-color: var(--color-card-bg);
+  border-radius: var(--border-radius-card);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  gap: 20px;
+  transition: transform var(--transition-speed);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin: 0;
+  color: var(--color-primary-text);
+  text-align: left;
+}
+
+.imageContainer {
+  flex: 1;
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: transparent;
+  min-height: 250px;
+  position: relative;
+}
+
+.placeholderImage {
+  color: var(--color-secondary-text);
+  font-size: 0.9rem;
+  padding: 40px;
+  border: 1px dashed #cbd5e1;
+  border-radius: 8px;
+  width: 100%;
+  text-align: center;
+}
+
+.productImage {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}

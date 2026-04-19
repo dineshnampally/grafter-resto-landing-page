@@ -1,0 +1,20 @@
+:root {
+  --color-primary-text: #1a1a1a;
+  --color-secondary-text: #666666;
+  --color-background: #ffffff;
+  --color-divider: #e5e5e5;
+  --color-card-bg: #f7f7f7;
+  --color-skeleton: #e2e8f0;
+
+  --gradient-main: linear-gradient(90deg, #5c9bf0, #e5ad6b);
+
+  --font-family-main: 'Inter', system-ui, -apple-system, sans-serif;
+
+  --spacing-main-padding: 80px;
+  --max-width: 1200px;
+
+  --border-radius-btn: 24px;
+  --border-radius-card: 16px;
+
+  --transition-speed: 300ms;
+}

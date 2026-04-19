@@ -1,0 +1,83 @@
+.features {
+  padding: 80px 0;
+  text-align: center;
+}
+
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.header {
+  max-width: 897px;
+  margin: 0 auto 60px;
+  position: relative;
+}
+
+.title {
+  font-family: 'Raleway', sans-serif;
+  font-size: 54px;
+  font-weight: 600;
+  line-height: 68px;
+  color: var(--color-primary-text);
+  margin-bottom: 32px;
+  letter-spacing: -0.035em;
+  max-width: 897px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.grafterr {
+  color: #777777;
+}
+
+
+.subtitle {
+  font-family: 'Raleway', sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 34px;
+  letter-spacing: -0.02em;
+  color: #777777;
+  max-width: 935px;
+  margin: 0 auto;
+}
+
+.centerSkeleton {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.carouselContainer {
+  margin-top: 50px;
+}
+
+.dummyTrack {
+  display: flex;
+  margin: 0 -12px;
+}
+
+.dummyItem {
+  flex: 0 0 33.3333%;
+  padding: 0 12px;
+}
+
+@media (max-width: 768px) {
+  .title {
+    font-size: 44px;
+    line-height: 1.2;
+  }
+}
+
+@media (max-width: 480px) {
+  .features {
+    padding: 40px 0;
+  }
+  .title {
+    font-size: 32px;
+    line-height: 1.2;
+  }
+  .subtitle {
+    padding: 0 16px;
+  }
+}
